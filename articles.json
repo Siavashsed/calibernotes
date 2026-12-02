@@ -624,5 +624,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Fund Is Fine. Your Missing Emergency Cash Isn't.",
+    "slug": "general-finance-tips-cash-first",
+    "meta_description": "Sound general finance tips start with cash buffers and cheap index funds, not clever tricks. Here's what I learned the expensive way, watches included.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/7680561/pexels-photo-7680561.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Swiss Watch Exports Fell Off a Cliff in 2020, and the Fairs Went With Them",
+    "slug": "swiss-watch-exports-2020-collapse-trade-fairs",
+    "meta_description": "Swiss watch exports collapsed in 2020 and Baselworld lost its footing. Here's what the numbers showed and why the old trade fair model won't return.",
+    "date": "April 24, 2020",
+    "date_iso": "2020-04-24",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/28656311/pexels-photo-28656311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fhs.swiss",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
