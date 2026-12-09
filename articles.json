@@ -760,5 +760,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Fund Is Fine. Your Cash Cushion Isn't.",
+    "slug": "general-finance-tips-watch-lovers",
+    "meta_description": "General finance tips from a watch collector who learned the hard way: fix your cash buffer first, automate the boring stuff, then buy the piece.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/40222121/pexels-photo-40222121.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "investor.vanguard.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Patek Killed the Nautilus 5711 and the Market Lost Its Mind",
+    "slug": "patek-nautilus-5711-discontinued-2021",
+    "meta_description": "Patek Philippe retired the steel Nautilus 5711 in 2021. Here's what the decision, the reaction and a $6.5 million auction told us about luxury watches.",
+    "date": "March 03, 2021",
+    "date_iso": "2021-03-03",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/3864039/pexels-photo-3864039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fhs.swiss",
+      "phillips.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
