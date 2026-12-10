@@ -795,5 +795,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Fund Is Not an Emergency Fund, So Fix That",
+    "slug": "general-finance-tips-collectors-cash-first",
+    "meta_description": "Good finance tips start with boring cash, cheap index funds and a rule for impulse buys. Here's what worked for me as a collector, with real numbers.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/12969343/pexels-photo-12969343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
