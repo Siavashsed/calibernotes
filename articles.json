@@ -829,5 +829,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Emergency Fund Matters More Than Any Stock Pick",
+    "slug": "emergency-fund-before-stock-picks",
+    "meta_description": "General finance tips from a collector who learned the hard way: build the cash buffer first, kill high-interest debt, then invest on autopilot.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/21792113/pexels-photo-21792113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
