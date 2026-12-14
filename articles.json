@@ -846,5 +846,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Emergency Fund Matters More Than Your Next Watch",
+    "slug": "finance-tips-cash-buffer-first-3",
+    "meta_description": "General finance tips from someone who learned the hard way: build the cash buffer first, automate it, and stop paying fees you can't see.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/34637758/pexels-photo-34637758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
