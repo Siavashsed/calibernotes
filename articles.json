@@ -863,5 +863,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Fund Is Not an Emergency Fund, and Other Money Mistakes",
+    "slug": "general-finance-tips-that-hold-up",
+    "meta_description": "The best general finance tips are boring on purpose: automate savings, keep cash separate, cut fees. Here's what worked for me, with real numbers.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/4386465/pexels-photo-4386465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
