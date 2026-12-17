@@ -880,5 +880,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Emergency Fund Matters More Than Any Investment Pick",
+    "slug": "emergency-fund-before-you-invest",
+    "meta_description": "General finance tips from experience: build a cash buffer first, automate savings, favor index funds, and treat watches as spending, not savings.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/8872717/pexels-photo-8872717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2024 Swiss Watch Slump Was a Correction, Not a Crisis",
+    "slug": "swiss-watch-slump-2024-correction",
+    "meta_description": "Swiss watch exports slid in 2024 as China cooled and grey-market prices fell. Here's what the correction meant for brands, dealers and buyers.",
+    "date": "August 03, 2024",
+    "date_iso": "2024-08-03",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/5158027/pexels-photo-5158027.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fhs.swiss",
+      "bloomberg.com",
+      "swatchgroup.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
