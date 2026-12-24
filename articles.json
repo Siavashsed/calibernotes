@@ -952,5 +952,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Fund Is Not an Emergency Fund",
+    "slug": "watch-fund-is-not-emergency-fund",
+    "meta_description": "General finance tips for watch lovers: clear card debt, hold real cash, automate investing and budget for the true cost of owning a watch.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/35230292/pexels-photo-35230292.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "morningstar.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Audemars Piguet's Code 11.59 Got Mauled Online. Try It On.",
+    "slug": "audemars-piguet-code-11-59-backlash",
+    "meta_description": "Audemars Piguet Code 11.59 launched in January 2019 to a brutal reaction. What the critics got right, what photos missed, and why it matters.",
+    "date": "November 06, 2019",
+    "date_iso": "2019-11-06",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/20022436/pexels-photo-20022436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "audemarspiguet.com",
+      "fhs.swiss"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
