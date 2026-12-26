@@ -989,5 +989,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "I Lost $3,300 Learning a Watch Isn't a Savings Account",
+    "slug": "watch-is-not-savings-account",
+    "meta_description": "General finance tips for watch buyers: clear card debt, hold real cash, do the resale tax math and fund your next piece without borrowing.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/5827770/pexels-photo-5827770.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "watchcharts.com",
+      "federalreserve.gov",
+      "irs.gov",
+      "investor.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
