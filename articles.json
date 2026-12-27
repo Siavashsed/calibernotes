@@ -1008,5 +1008,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The $3,300 Watch Mistake That Fixed My Money Habits",
+    "slug": "finance-tips-watch-mistake-money-habits",
+    "meta_description": "General finance tips from a watch collector: build a cash buffer, cut fees, trade less and price your collection at what it would really sell for.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/6329025/pexels-photo-6329025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "watchcharts.com",
+      "federalreserve.gov",
+      "irs.gov",
+      "sec.gov",
+      "spglobal.com",
+      "onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
