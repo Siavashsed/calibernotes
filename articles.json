@@ -1029,5 +1029,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Box Is Not an Emergency Fund",
+    "slug": "watch-box-is-not-emergency-fund",
+    "meta_description": "Finance tips for watch owners: build cash first, kill card debt, and price your collection at what a dealer will pay today.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/7883987/pexels-photo-7883987.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "irs.gov",
+      "spglobal.com",
+      "onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
