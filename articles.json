@@ -1049,5 +1049,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Box Is Not an Emergency Fund. Stop Pretending.",
+    "slug": "watch-box-is-not-emergency-fund-2",
+    "meta_description": "General finance tips for watch buyers: hold cash first, price the resale haircut, and give your next watch its own account.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/545064/pexels-photo-545064.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "irs.gov",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
