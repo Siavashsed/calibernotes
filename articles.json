@@ -1068,5 +1068,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $6,000 Watch Isn't an Emergency Fund. Fix That First",
+    "slug": "watch-is-not-emergency-fund",
+    "meta_description": "Finance tips for watch buyers: build cash first, kill card debt, and stop counting your collection as an investment.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/29799648/pexels-photo-29799648.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "watchcharts.com",
+      "irs.gov",
+      "faculty.haas.berkeley.edu"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
