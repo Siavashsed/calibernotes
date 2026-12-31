@@ -1087,5 +1087,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $5,200 Speedmaster Taught Me What Budgets Never Did",
+    "slug": "finance-tips-speedmaster-lesson",
+    "meta_description": "General finance tips from a watch collector: build cash first, kill card debt, and stop calling your watches an investment.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/8937581/pexels-photo-8937581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "onlinelibrary.wiley.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Patek's $41,000 Cubitus Bets Big on Square at a Bad Moment",
+    "slug": "patek-philippe-cubitus-2024-launch",
+    "meta_description": "Patek Philippe's Cubitus arrives in October 2024 to loud jeers and a cooling market. Why the square watch matters, and what buyers should do.",
+    "date": "October 23, 2024",
+    "date_iso": "2024-10-23",
+    "author": "Thom Sterling",
+    "image": "",
+    "outbound_links": [
+      "fhs.swiss",
+      "patek.com",
+      "phillips.com",
+      "watchcharts.com"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
