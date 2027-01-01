@@ -1126,5 +1126,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Watch Box Is a Lousy Finance Plan",
+    "slug": "watch-box-lousy-finance-plan",
+    "meta_description": "General finance tips for watch lovers: build cash first, kill card debt, automate investing, and budget for watches as spending.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Thom Sterling",
+    "image": "https://images.pexels.com/photos/4962535/pexels-photo-4962535.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com",
+      "onlinelibrary.wiley.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
